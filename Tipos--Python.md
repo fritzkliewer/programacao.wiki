@@ -24,7 +24,7 @@ Com o loop while, podemos executar um conjunto de instruções enquanto uma cond
 `i = 1
 while i < 6:
   print(i)
-  i += 1`> 1 2 3 4 5
+  i += 1`**output--->**1 2 3 4 5
 
 ## Lista
 Listas são usadas para armazenar múltiplos itens em uma única variável.
@@ -47,4 +47,4 @@ Como as listas são indexadas, elas podem conter itens com o mesmo valor:
 
 Listas são criadas usando colchetes:
 
-`listafrutas = ["maçã", "banana", "cereja", "banana"]` <br>  `print(listafrutas[1])` output--->banana
+`listafrutas = ["maçã", "banana", "cereja", "banana"]` <br>  `print(listafrutas[1])` **output--->**banana
