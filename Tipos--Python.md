@@ -5,6 +5,18 @@ O código Python em um [módulo](https://docs.python.org/pt-br/3/glossary.html#t
 ### Exemplo:
 `import math` Importa o módulo math no módulo atual e permite usar funções como pow() e log() escritas no módulo math.
 
+## Funções lambda
+Uma função lambda é uma pequena função anônima.
+
+Uma função lambda pode receber qualquer número de argumentos, mas pode conter apenas uma expressão.
+
+### Sintaxe
+`lambda argumentos : expressão`
+A expressão é executada e o resultado é retornado.
+
+### Exemplo:
+`clear = lambda: os.system('cls')` Atribui o argumento( função neste caso ) à variável clear, que se torna uma função com o argumento 'cls'
+
 ## Lista
 Listas são usadas para armazenar múltiplos itens em uma única variável.
 
