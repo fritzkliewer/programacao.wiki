@@ -17,6 +17,15 @@ A expressão é executada e o resultado é retornado.
 ### Exemplo:
 `clear = lambda: os.system('cls')` Atribui o argumento( função neste caso ) à variável clear, que se torna uma função com o argumento 'cls'
 
+## O loop while
+Com o loop while, podemos executar um conjunto de instruções enquanto uma condição for verdadeira.
+
+### Exemplo:
+`i = 1
+while i < 6:
+  print(i)
+  i += 1`> 1 2 3 4 5
+
 ## Lista
 Listas são usadas para armazenar múltiplos itens em uma única variável.
 
