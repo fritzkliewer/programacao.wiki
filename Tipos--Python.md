@@ -2,7 +2,7 @@
 
 O código Python em um [módulo](https://docs.python.org/pt-br/3/glossary.html#term-module) obtém acesso ao código em outro módulo pelo processo de [importação](https://docs.python.org/pt-br/3/glossary.html#term-importing) dele. A instrução [import](https://docs.python.org/pt-br/3/reference/simple_stmts.html#import) é a maneira mais comum de invocar o mecanismo de importação
 
-# Exemplo:
+### Exemplo:
 `import math` Importa o módulo math no módulo atual e permite usar funções como pow() e log()
 
 ## Lista
