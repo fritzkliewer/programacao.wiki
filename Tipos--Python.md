@@ -11,7 +11,7 @@ Quando dizemos que as listas são ordenadas, isso significa que os itens possuem
 
 Se você adicionar novos itens a uma lista, eles serão inseridos ao final dela.
 
-Nota: Existem alguns métodos de lista que podem alterar a ordem, mas, de modo geral, a ordem dos itens permanece inalterada.
+**Nota:** Existem alguns métodos de lista que podem alterar a ordem, mas, de modo geral, a ordem dos itens permanece inalterada.
 
 As listas são mutáveis, o que significa que podemos alterar, adicionar ou remover itens após a criação da lista.
 
