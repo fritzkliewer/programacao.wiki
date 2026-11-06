@@ -19,4 +19,4 @@ Como as listas são indexadas, elas podem conter itens com o mesmo valor:
 
 Listas são criadas usando colchetes:
 
-`listafrutas = ["maçã", "banana", "cereja", "banana"]` <br>  `print(listafrutas)`
+`listafrutas = ["maçã", "banana", "cereja", "banana"]` <br>  `print(listafrutas[1])` output--->banana
