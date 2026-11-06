@@ -3,6 +3,20 @@ Listas são usadas para armazenar múltiplos itens em uma única variável.
 
 As listas são um dos 4 tipos de dados nativos do Python usados ​​para armazenar coleções de dados; os outros 3 são Tuple, Set e Dictionary, cada um com características e usos diferentes.
 
+Os itens de uma lista são ordenados, mutáveis ​​e permitem valores duplicados.
+
+Os itens de uma lista são indexados: o primeiro item tem o índice [0], o segundo item tem o índice [1], e assim por diante.
+
+Quando dizemos que as listas são ordenadas, isso significa que os itens possuem uma ordem definida, e essa ordem não será alterada.
+
+Se você adicionar novos itens a uma lista, eles serão inseridos ao final dela.
+
+Nota: Existem alguns métodos de lista que podem alterar a ordem, mas, de modo geral, a ordem dos itens permanece inalterada.
+
+As listas são mutáveis, o que significa que podemos alterar, adicionar ou remover itens após a criação da lista.
+
+Como as listas são indexadas, elas podem conter itens com o mesmo valor:
+
 Listas são criadas usando colchetes:
 
-`thislist = ["apple", "banana", "cherry"]` <br>  `print(thislist)`
+`listafrutas = ["maçã", "banana", "cereja", "banana"]` <br>  `print(listafrutas)`
