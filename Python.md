@@ -25,6 +25,7 @@ Com o loop while, podemos executar um conjunto de instruções enquanto uma cond
 while i < 6:
   print(i)
   i += 1` **output--->** 1 2 3 4 5
+[while.py](https://github.com/fritzkliewer/programacao/blob/main/while.py)
 
 ## Lista
 Listas são usadas para armazenar múltiplos itens em uma única variável.
