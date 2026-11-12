@@ -21,9 +21,9 @@ A expressão é executada e o resultado é retornado.
 Com o loop while, podemos executar um conjunto de instruções enquanto uma condição for verdadeira.
 
 ### Exemplo:
-`i = 1`
-`while i < 6:`
-`  print(i)`
+`i = 1`<br>
+`while i < 6:`<br>
+`  print(i)`<br>
 `  i += 1` <br>
 **output--->** 1 2 3 4 5<br>
 [while.py](https://github.com/fritzkliewer/programacao/blob/main/while.py)
