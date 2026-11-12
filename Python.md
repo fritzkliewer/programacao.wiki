@@ -28,6 +28,15 @@ Com o loop while, podemos executar um conjunto de instruções enquanto uma cond
 **output--->** 1 2 3 4 5<br>
 [while.py](https://github.com/fritzkliewer/programacao/blob/main/while.py)
 
+## O loop For
+Os loops `for` são utilizados quando se deseja repetir um bloco de código um número fixo de vezes. O loop `for` é sempre empregado em conjunto com um objeto iterável, como uma lista ou um intervalo (`range`). Em Python, a instrução `for` percorre os elementos de uma sequência, um a um, executando o bloco de código a cada iteração. Diferente do `for`, o loop `while` é utilizado quando uma condição precisa ser verificada a cada iteração, ou quando se deseja repetir um bloco de código indefinidamente.
+
+### Exemplos:
+`for x in range(0, 3):`<br>
+`  print("Estamos na iteração %d" % (x))`<br>
+[for.py](https://github.com/fritzkliewer/programacao/blob/main/for.py)
+
+
 ## Lista
 Listas são usadas para armazenar múltiplos itens em uma única variável.
 
