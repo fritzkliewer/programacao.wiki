@@ -22,9 +22,9 @@ Com o loop while, podemos executar um conjunto de instruções enquanto uma cond
 
 ### Exemplo:
 `i = 1
-while i < 6:
-  print(i)
-  i += 1` **output--->** 1 2 3 4 5
+while i < 6:<br>
+  print(i)<br>
+  i += 1` **output--->** 1 2 3 4 5<br>
 [while.py](https://github.com/fritzkliewer/programacao/blob/main/while.py)
 
 ## Lista
